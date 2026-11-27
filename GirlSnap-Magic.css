@@ -1,0 +1,139 @@
+body {
+background: linear-gradient(to bottom, #800019, #e95367);
+}
+
+#Grid {
+margin: 0px auto;
+width: 100%;
+height: 100%;
+display: grid;
+grid-template-areas:
+"header header header header header"
+"I1 menu menu . ."
+". . menu2 menu2 I2"
+"I3 menu3 menu3 . . "
+"footer . . . .";
+grid-template-columns: repeat (6,1fr);
+gap: 5px;
+padding: 1px;
+align-items: center;
+}
+
+#grid div {
+    padding: 10px;
+}
+
+#grid div.menu {
+    grid-area:header;
+    text-align: center;
+}
+
+#grid div.Information1 {
+grid-area: menu;
+text-align: left;
+line-height: 1.5;
+animation: fadeIn 1.5s ease-in;
+
+}
+
+#grid div.Information2 {
+grid-area: menu2;
+text-align: right;
+line-height: 1.5;
+animation: fadeIn 1.5s ease-in;
+}
+
+#grid div.Information3 {
+grid-area: menu3;
+text-align: left;
+line-height: 1.5;
+animation: fadeIn 1.5s ease-in;
+}
+
+#grid div.Image1 {
+    grid-area: I1;
+    justify-self: center;
+    background-color: #ffa8b4; 
+    animation: fadeIn 1.5s ease-in;
+
+}
+
+#grid div.Image2 {
+    grid-area: I2;
+    justify-self: center;
+    background-color: #ffa8b4;
+    animation: fadeIn 1.5s ease-in;
+}
+
+#grid div.Image3 {
+    grid-area: I3;
+    justify-self: center;
+    background-color: #ffa8b4;
+    animation: fadeIn 1.5s ease-in;
+}
+
+#grid div.footer {
+    grid-area: footer;
+    bottom: 0;
+    left: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    font-family: "caveat", sans-serif;
+    font-size: 22px;
+    color: white;
+    animation: fadeIn 1.5s ease-in;
+}
+
+h2 {
+    font-family: "Molle", cursive;
+    font-size: 30px;
+    color:#ff3b65;
+    animation: fadeIn 1.5s ease-in;
+}
+
+h3 {
+    font-family: "caveat", sans-serif;
+    font-weight: bold;
+    font-size: 22px;
+    color: rgb(255, 228, 228);
+    animation: fadeIn 1.5s ease-in;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+
+.button {
+  display: inline-block;
+  padding: 10px;
+  background-color:#ff5e6c;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-family: "caveat", sans-serif;
+  font-weight: bold;
+  text-align: center;
+}
+
+.button:hover {
+cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fadeIn {
+    animation: fadeIn 1s ease-in;
+}
